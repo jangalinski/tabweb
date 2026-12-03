@@ -14,7 +14,7 @@ markdown = "0.7.18"
 assertk = "0.28.1"
 
 dokka = "2.3.0"
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 
 cdn-tabler-core = "1.6.1"
 cdn-tabler-icons = "3.46.0"
