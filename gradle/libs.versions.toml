@@ -5,7 +5,7 @@ kotlin-code-generation = "0.5.2"
 schema2class = "0.1.0"
 
 compose-html = "1.12.2"
-kobweb = "0.25.1"
+kobweb = "0.26.0"
 compose-runtime = "1.11.4"
 jetbrains-compose = "1.12.2"
 
